@@ -4,7 +4,7 @@ from fastapi import FastAPI
 
 from app.database import Base, engine
 from app import models
-from app.routes import auth, users
+from app.routes import auth, users, tasks
 
 
 @asynccontextmanager
@@ -22,7 +22,7 @@ app = FastAPI(
 
 app.include_router(auth.router)
 app.include_router(users.router)
-
+app.include_router(tasks.router)
 
 @app.get("/health", tags=["Health"])
 def health_check():
