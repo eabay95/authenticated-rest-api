@@ -183,3 +183,5 @@ secret management, and additional security monitoring.
 ## Author
 
 Elias Abay
+
+![CI](https://github.com/eabay95/authenticated-rest-api/actions/workflows/ci.yml/badge.svg)
